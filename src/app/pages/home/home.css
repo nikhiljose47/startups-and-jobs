@@ -1,0 +1,100 @@
+/* -------------------------------------------------------
+   GLOBAL FEEL
+------------------------------------------------------- */
+:host {
+  display: block;
+  background: #fafafa;
+}
+
+/* -------------------------------------------------------
+   TYPOGRAPHY
+------------------------------------------------------- */
+h1, h5, h6 {
+  letter-spacing: -0.02em;
+}
+
+p {
+  line-height: 1.55;
+}
+
+/* -------------------------------------------------------
+   STATUS PANEL
+------------------------------------------------------- */
+aside .card {
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+aside .fw-semibold {
+  color: #111;
+}
+
+aside .fs-5 {
+  font-weight: 600;
+  color: #000;
+}
+
+/* -------------------------------------------------------
+   CARDS (RIGHT SIDE)
+------------------------------------------------------- */
+.card {
+  border-radius: 16px;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 0.92rem;
+}
+
+/* -------------------------------------------------------
+   BUTTONS
+------------------------------------------------------- */
+.btn-outline-dark {
+  border-radius: 10px;
+  font-weight: 500;
+  padding: 0.55rem 0.9rem;
+
+  &:hover {
+    background: #111;
+    color: #fff;
+  }
+}
+
+/* -------------------------------------------------------
+   HERO
+------------------------------------------------------- */
+section:first-of-type h1 {
+  color: #111;
+}
+
+section:first-of-type p {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* -------------------------------------------------------
+   RESPONSIVE TWEAKS
+------------------------------------------------------- */
+@media (max-width: 768px) {
+  aside {
+    order: 2;
+  }
+
+  section.col-lg-10 {
+    order: 1;
+  }
+
+  .hover-card:hover {
+    transform: none;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  }
+}
